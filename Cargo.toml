@@ -1,0 +1,22 @@
+[package]
+name = "tactum"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+license = "MIT OR Apache-2.0"
+description = "Zero-dependency hybrid input router for canvas apps and games: multi-touch gestures, mouse/trackpad normalization, pointer-lock policy, and physical keymaps."
+repository = "https://github.com/luofang34/tactum"
+documentation = "https://docs.rs/tactum"
+readme = "README.md"
+keywords = ["input", "touch", "gesture", "keymap", "wasm"]
+categories = ["game-development", "gui", "wasm"]
+
+[features]
+default = []
+serde = ["dep:serde"]
+
+[dependencies]
+serde = { version = "1", optional = true, features = ["derive"] }
+
+[dev-dependencies]
+serde_json = "1"
